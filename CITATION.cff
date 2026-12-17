@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this dataset or code, please cite the accompanying paper."
+title: "math-curriculum-network: cross-course knowledge network of undergraduate mathematics in ICT engineering programmes"
+abstract: >-
+  Curriculum knowledge network of 170 topics and 235 prerequisite edges across
+  eleven mathematics courses taken by four network-information engineering
+  programmes, an expert-adjudicated pool of 44 candidate cross-course links,
+  the demand subgraphs of twelve engineering problems, the coding protocol and
+  inter-coder agreement results, and the code that reproduces every reported
+  number and figure.
+type: software
+authors:
+  - family-names: Li
+    given-names: Weipeng
+  - family-names: Qi
+    given-names: Xinshe
+  - family-names: Wang
+    given-names: Xin
+version: 1.0.0
+date-released: 2026-12-17
+license: MIT
+keywords:
+  - curriculum knowledge network
+  - mathematics education
+  - engineering education
+  - network analysis
+  - course coherence
+# TODO: replace with the public repository URL before releasing.
+# repository-code: "https://github.com/<account>/math-curriculum-network"

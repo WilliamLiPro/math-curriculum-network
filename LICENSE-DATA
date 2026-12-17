@@ -1,0 +1,29 @@
+Data and documentation licence: Creative Commons Attribution 4.0 International
+(CC BY 4.0)
+
+Copyright (c) 2026 Weipeng Li, Xinshe Qi, Xin Wang
+
+This licence covers the contents of data/, review/ and figures/ in this
+repository: the curriculum knowledge network, the candidate link pool, the
+engineering-problem demand tables, the coding protocol and review records,
+and the figures generated from them.
+
+You are free to:
+
+  Share — copy and redistribute the material in any medium or format, for any
+  purpose, even commercially.
+
+  Adapt — remix, transform, and build upon the material for any purpose, even
+  commercially.
+
+Under the following terms:
+
+  Attribution — You must give appropriate credit, provide a link to the
+  licence, and indicate if changes were made. You may do so in any reasonable
+  manner, but not in any way that suggests the licensor endorses you or your
+  use. Please cite the accompanying paper (see CITATION.cff).
+
+Full licence text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+The source code in code/ is licensed separately under the MIT licence
+(see LICENSE).

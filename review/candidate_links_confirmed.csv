@@ -1,0 +1,45 @@
+﻿source,target,selected,origin,type,rationale,expert_decision
+FUN.3,MA.12.2,no,original14,,,
+FUN.3,MA.7.1,no,proposed_extra,tool,拉普拉斯变换求解一阶线性微分方程,confirm
+FUN.4,MA.12.4,no,proposed_extra,gen,谱系同族推广：傅里叶级数（连续周期）→傅里叶变换→Z变换（离散序列的复频域分析），单位圆上取值的Z变换即离散傅里叶分析,revise
+FUN.5,MA.12.4,no,proposed_extra,equ,傅里叶级数即内积空间中的正交展开（复变函数视角）,confirm
+LA.1.1,MA.10.3,no,original14,,,
+LA.2.2,MAT.5,no,original14,,,
+LA.3.2,PR.9.3,no,proposed_extra,pre,最小二乘解的存在唯一性：XᵀX可逆⟺X列满秩（秩=未知数个数），定理陈述直接引用秩的判定，去掉秩无法书写,revise
+LA.5.1,MA.12.4,yes,original14,,,
+LA.5.1,MLM.5,no,proposed_extra,pre,"再生核希尔伯特空间定义为带再生核的（完备）内积空间，再生性⟨f,K(x,·)⟩=f(x)直接以内积书写，内积空间是其前置",revise
+LA.5.1,PR.9.3,no,original14,,,
+LA.5.2,MAT.2,no,proposed_extra,gen,特征值分解向非方阵的推广即奇异值分解,confirm
+LA.5.2,NUM.5,no,proposed_extra,pre,特征值概念是特征值数值算法的先修,confirm
+LA.5.4,MAT.7,no,proposed_extra,pre,Weyl不等式、Davis–Kahan扰动界的陈述与证明建立在实对称矩阵正交对角化（谱定理）之上，直接依赖谱分解,revise
+LA.5.4,MLM.5,no,proposed_extra,tool,核方法的Mercer谱展开调用实对称矩阵对角化,confirm
+LA.5.4,PR.4.4,yes,original14,,,
+LA.5.5,OPT.1,no,proposed_extra,pre,可微函数凸性判据∇²f半正定以二次型（Hessian）的正定性判定为内容，判据陈述直接引用二次型标准形理论,revise
+LA.5.6,PR.4.4,yes,original14,,,
+MA.10.1,PR.3.1,no,proposed_extra,tool,"P((X,Y)∈D)=∬_D f(x,y)dxdy，二重积分是计算工具；联合分布的定义（分布函数、密度规范性）不引用二重积分",revise
+MA.10.3,PR.2.5,no,original14,,,
+MA.10.3,PR.3.5,no,proposed_extra,pre,"二维随机变量变换的密度公式 f(u,v)=f(x(u,v),y(u,v))·|∂(x,y)/∂(u,v)| 的陈述内嵌雅可比行列式，去掉雅可比概念公式无法书写",revise
+MA.12.3,NUM.2,no,proposed_extra,tool,插值误差余项 f(x)−p_n(x)=f⁽ⁿ⁺¹⁾(ξ)ω(x)/(n+1)! 由泰勒展开（罗尔定理）导出，幂级数（泰勒）展开是插值误差分析的工具,revise
+MA.12.4,NUM.2,no,proposed_extra,tool,傅里叶部分和即前n阶三角多项式的最佳平方逼近（L²正交投影），傅里叶展开是函数逼近的一种方法，逼近论框架可独立陈述,revise
+MA.3.3,NUM.3,no,proposed_extra,tool,数值积分的误差估计由泰勒展开给出,confirm
+MA.3.3,OPT.4,no,proposed_extra,tool,信赖域子问题由泰勒二阶展开构造,confirm
+MA.3.4,OPT.1,no,proposed_extra,gen,凸函数是单调性/极值性质的推广,confirm
+MA.3.7,OPT.3,no,proposed_extra,equ,牛顿求根迭代与牛顿/拟牛顿优化是同一迭代框架（标量→多元）,confirm
+MA.5.2,MA.7.1,no,original14,,,
+MA.6.3,PR.4.1,no,original14,,,
+MA.7.3,NUM.6,yes,proposed_extra,pre,二阶常系数线性方程是常微分方程数值解的先修,confirm
+MA.9.4,OPT.10,no,proposed_extra,gen,随机梯度法是梯度下降以随机梯度估计替代全梯度的推广；ADMM属增广拉格朗日–对偶分解框架，与梯度法为并行的一阶方法谱系,revise
+MA.9.4,OPT.3,no,proposed_extra,pre,牛顿方向H⁻¹∇f与拟牛顿更新均以梯度为基本量，迭代公式内嵌∇f，直接引用,revise
+MA.9.5,MLM.2,no,proposed_extra,tool,EM算法的M步是多元极值问题,confirm
+MA.9.5,OPT.5,no,proposed_extra,gen,拉格朗日对偶是条件极值的对偶推广,confirm
+MA.9.5,OPT.6,no,original14,,,
+MA.9.5,OPT.7,yes,original14,,,
+MAT.2,PR.9.3,no,proposed_extra,tool,SVD直接构造最小二乘/伪逆解 x=A⁺b=Σᵢ(uᵢᵀb/σᵢ)vᵢ，是解LS问题（含病态、秩亏）的直接工具,revise
+MLM.1,PR.3.2,no,proposed_extra,pre,概率图模型的边缘推断 p(xᵢ)=Σ_{x∖{i}}∏ψ 直接引用边缘分布概念，去掉该概念无法陈述推断目标（方向：PR.3.2→MLM.1）,revise
+MLM.1,PR.3.3,no,proposed_extra,pre,有向图模型分解式 p(x)=∏ᵢp(xᵢ|pa(xᵢ)) 直接引用条件分布，因子与d-分离即以条件分布编码依赖（方向：PR.3.3→MLM.1）,revise
+MLM.3,PR.7.2,no,proposed_extra,pre,"ELBO由似然与先验构造：L(q)=E_q[log p(x,z)]−E_q[log q(z)]，变分推断是边缘似然（证据）最大化的近似实现（方向：PR.7.2→MLM.3）",revise
+NUM.4,PR.9.3,no,proposed_extra,tool,最小二乘正规方程用迭代法求解,confirm
+NUM.7,PR.5.2,yes,original14,,,
+PR.1.4,PR.7.2,yes,original14,,,
+PR.2.4,STO.3,yes,proposed_extra,pre,泊松过程定义直接写出独立增量N(t)−N(s)~Pois(λ(t−s))、等待时间~Exp(λ)，公式内嵌常见分布，去掉则无法陈述（方向：PR.2.4→STO.3）,revise
+PR.4.3,STO.5,no,proposed_extra,pre,Wiener–Khinchin：功率谱由自协方差函数的傅里叶变换定义 S(ω)=∫R(τ)e^{−iωτ}dτ，陈述直接引用协方差函数（方向：PR.4.3→STO.5）,revise
