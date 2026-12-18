@@ -2,7 +2,7 @@
 
 本仓库是论文《网信类专业本科数学课程的知识链路分析与补边设计》的配套材料，包含：一个由 **170 个知识点、235 条依赖边**构成的跨课程数学知识网络、经过专家逐条裁决的 **44 条候选补充连接**、12 个工程问题的需求子图，以及**可一键复现全文数字与四张插图**的代码。
 
-数据与代码的用途只有两个：让审稿人和读者能在不安装任何第三方库的情况下复核论文中的每个数字（`code/verify_numbers.py`），以及重绘论文中的四张图（`code/make_figures.py`）。
+作用：便于读者复核论文中的每个数字（`code/verify_numbers.py`），以及重绘论文中的四张图（`code/make_figures.py`），或者使用本仓库方法为其它知识网络寻找最优增边。
 
 ---
 
@@ -33,8 +33,7 @@ python code/make_figures.py 2      # 只画图 2
 ```
 
 - `verify_numbers.py` 只读 `data/`，不依赖任何第三方库，输出可直接与论文表格逐项对照。
-- `make_figures.py` 需要 `numpy`、`networkx`、`matplotlib`。中文字体按 SimSun → 微软雅黑 → Songti → Noto Serif/Sans CJK 的顺序自动探测；若都没有，脚本会退回默认字体并告警（中文会显示为方框），但不会中断。
-- 图 1 的布局用固定随机种子（`spring_layout(seed=20240601, k=0.55, iterations=420)`），同一环境下重绘结果一致。
+- `make_figures.py` 需要 `numpy`、`networkx`、`matplotlib`。绘制论中的插图。
 
 ## 3. 数据文件
 
@@ -56,7 +55,7 @@ python code/make_figures.py 2      # 只画图 2
 
 字段级说明见 [`data/README.md`](data/README.md)。
 
-## 4. 可复现的关键数字
+## 4. 可复现的结果
 
 `python code/verify_numbers.py` 的实际输出（与论文表 3、表 5、4.3 节一致）：
 
